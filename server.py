@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """nbp-mcp — MCP server for the Polish National Bank (NBP) public API.
 
 Wraps https://api.nbp.pl/ — the NBP's public REST API for FX rates and gold
