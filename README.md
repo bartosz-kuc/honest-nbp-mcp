@@ -1,5 +1,7 @@
 # honest-nbp-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-nbp-mcp -->
+
 Local MCP server for the Polish National Bank (NBP) public API — exchange rates and gold fixing, no authentication required.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
@@ -64,6 +66,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-nbp-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add nbp -- uvx honest-nbp-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "nbp": {
+      "command": "uvx",
+      "args": ["honest-nbp-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-nbp-mcp` works too; it installs the `honest-nbp-mcp` command.
 
 ## Example usage
 

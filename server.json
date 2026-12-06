@@ -1,10 +1,23 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "nbp-mcp",
-  "description": "Local MCP server for NBP FX rates + gold fixing (Polish accounting-ready data).",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-nbp-mcp",
+  "title": "NBP Exchange Rates",
+  "description": "Local MCP server for NBP exchange rates and gold prices (Polish accounting-ready data).",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-nbp-mcp",
     "source": "github"
   },
-  "version": "0.1.0"
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-nbp-mcp",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "honest-nbp-mcp",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
